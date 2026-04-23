@@ -52,8 +52,8 @@ Whether you need to quickly extract keywords or require semantic understanding, 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/keyword-extraction.git
-   cd keyword-extraction
+   git clone https://github.com/sinchanamu19/NLP-Project
+   cd NLP
    ```
 
 2. **Create a virtual environment** (recommended)
